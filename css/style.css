@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Tahoma, Arial;
+}
+
+.quiz-app{
+         background: linear-gradient(180deg, #e9d5ff, #c084fc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+.quiz{
+    background-color: #f5f5f5;
+    padding: 20px;
+    width: 800px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border-radius: 30px;
+    
+   
+}
+.quiz-info{
+    background-color: #fff;
+    padding: 10px;
+    display: flex;
+     justify-content: space-between;
+
+
+}
+.quiz-area{
+    background-color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+}
+.quiz-area h2{
+    margin:0;
+}
+.answers-area{
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #fff;
+}
+.answers-area .answer{
+    padding: 15px;
+    margin-top: 10px;
+    background-color: #f5f5f5;
+}
+.answers-area .answer input[type="radio"]:checked{
+    color:#c084fc;
+}
+.answers-area .answer label{
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    color:#5a5757;
+    margin-left: 5px;
+}
+.submit-button{
+    background-color: #c084fc;
+    color:#fff;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;  
+    
+
+}
+.submit-button:hover{
+    background-color: #fff;
+    color: #c084fc;
+}
+.submit-button:focus{
+    outline: none;
+}
+
+.bullets{
+    background-color: #fff;
+    border: 1px solid #dfdfdf;
+    display: flex;
+    padding: 10px;
+    margin-top: 5px;
+    justify-content: space-between;
+
+}
+.quiz-app .bullets .spans {
+    display: flex;
+}
+
+.quiz-app .bullets .spans span {
+    width: 15px;
+    height: 15px;
+    background-color: #ddd;
+    margin-right: 5px;
+    border-radius: 50%;
+}
+
+.quiz-app .bullets .spans span.onclick {
+    background-color: #c084fc !important;
+}
+.result{
+    margin-top: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.result span.bad{
+    color:red;
+
+}
+.result span.good{
+    color:green;
+    
+}
+.result span.perfect{
+    color:#c084fc;
+    
+}
+
+input[type="radio"] {
+    accent-color: #c084fc;
+}
+
+.answers-area .answer:has(input[type="radio"]:checked) label {
+    color: #c084fc;
+    font-weight: bold;
+}
